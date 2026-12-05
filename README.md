@@ -13,7 +13,13 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+-->🚀 About Me
+
+👋 Hi, I'm Abhishek Vishwakarma
+🎓 GITM COllege – CSE(Data Science) Student
+💻 AI ENGINEER | PYTHON | JAVA | 
+🚀 Building Apps,Website & Crazy Ideas
+⚡ Learning Something New Every Day
 
 
 
