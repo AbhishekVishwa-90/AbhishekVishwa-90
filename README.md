@@ -14,8 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# 💫 About Me:
-<br><br>🌱 **I'm currently learning:**  <br>🐍 Python | 🗄️ SQL | 📊 Power BI | 🤖 Machine Learning | 🧠 Deep Learning | ✨ Artificial Intelligence.<br><br>💬 **Ask me about:**  <br>🐍 Python | 🗄️ SQL | 📊 Excel | 📈 Power BI | 🔍 Data Analytics | 👁️ OpenCV | 🤖 Face Recognition.<br><br>⚡ **Fun fact:**  <br>🚀 I love turning creative ideas into real-world projects and learning something new through coding every day! 💡
+
 
 
 # 💻 Tech Stack:
